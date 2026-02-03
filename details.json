@@ -1,0 +1,53 @@
+{
+  "muhasin": {
+    "email": "ahamedamuhasin@gmail.com",
+    "missing_date": "2025-06-17",
+    "image_path": "missing_persons_data\\images\\muhasin_20250617_120123.jpg",
+    "added_date": "2025-06-17T12:01:26.747036"
+  },
+  "junaith": {
+    "email": "ngkjunaith@gmail.com",
+    "missing_date": "2025-06-17",
+    "image_path": "missing_persons_data\\images\\junaith_20250617_122935.jpg",
+    "added_date": "2025-06-17T12:29:39.428261",
+    "latitude": 28.6519,
+    "longitude": 77.2315,
+    "city": "Delhi"
+  },
+  "syed": {
+    "email": "jesbear3@gmail.com",
+    "missing_date": "2025-06-19",
+    "image_path": "missing_persons_data\\images\\syed_20250619_141507.jpg",
+    "added_date": "2025-06-19T14:15:09.863124",
+    "latitude": 13.0878,
+    "longitude": 80.2785,
+    "city": "Chennai"
+  },
+  "ahamed": {
+    "email": "ahamedamuhasin@gmail.com",
+    "missing_date": "2025-06-17",
+    "image_path": "missing_persons_data\\images\\ahamed_20250617_170352.jpg",
+    "added_date": "2025-06-17T17:03:54.322058",
+    "latitude": 13.102965,
+    "longitude": 80.288955,
+    "city": "Chennai"
+  },
+  "sam": {
+    "email": "sahanashrin08@gmail.com",
+    "missing_date": "2025-06-19",
+    "image_path": "missing_persons_data\\images\\sam_20250619_125021.jpg",
+    "added_date": "2025-06-19T12:50:23.693342",
+    "latitude": 13.0878,
+    "longitude": 80.2785,
+    "city": "Chennai"
+  },
+  "sumesh": {
+    "email": "muhas9600@gmail.com",
+    "missing_date": "2025-06-19",
+    "image_path": "missing_persons_data\\images\\sumesh_20250619_104202.jpg",
+    "added_date": "2025-06-19T10:42:05.086656",
+    "latitude": 9.919,
+    "longitude": 78.1195,
+    "city": "Madurai"
+  }
+}
